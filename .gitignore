@@ -1,0 +1,7 @@
+﻿*.apk
+*.jks
+*.keystore
+*.p12
+*.ipynb
+audio-pack.zip
+.env
